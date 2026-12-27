@@ -177,7 +177,7 @@ groups:
   - name: alerting_rules
     rules:
       - alert: elasticsearch_cluster_health_red_simple
-        # this experssion is a trigger rule inside of zabbix
+        # this expression is a trigger rule inside of zabbix
         expr: elasticsearch_cluster_health_red > 0
 
       # multiple alerts can be used for the same metric
