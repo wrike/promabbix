@@ -22,7 +22,7 @@ Loader = YamlLoader
 
 class DataLoader:
     """
-    Class DataLoader to serialize JSON/YAML file.
+    Class DataLoader to deserialize JSON/YAML file.
     """
 
     def __init__(self) -> None:
